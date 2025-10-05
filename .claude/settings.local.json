@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(npm run dev:*)",
+      "Bash(npm install:*)",
+      "Bash(npm run electron:dev:*)",
+      "Bash(npm run electron:build:*)",
+      "Bash(start \"\" \"dist/Design System Setup 0.1.0.exe\")",
+      "Bash(node:*)",
+      "Bash(electron-builder:*)",
+      "Bash(npx electron-builder:*)",
+      "Bash(explorer:*)",
+      "Bash(start \"\" \"dist\")",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git branch:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
